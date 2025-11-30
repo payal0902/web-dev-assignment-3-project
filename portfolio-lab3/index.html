@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Payal</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hello, I'm <span class="name-highlight">Payal</span></h1>
+          <h2 class="role">Full Stack Developer</h2>
+          <p>Beginner-friendly portfolio showing projects, skills, and contact.</p>
+          <a href="#projects" class="btn">See Projects</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=500&q=80" alt="Coding workspace">
+          <h4>Project One</h4>
+          <p>Short description</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills container fade-in">
+      <h3>Skills</h3>
+       <p>I am a BCA (Hons) AI & Data Science student passionate about coding and web development. This portfolio project is part of my Lab Assignment, showcasing my skills in HTML, CSS, Flexbox, Grid, responsive design, animations, and clean UI layout.</p>
+    </section>
+
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React</div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container fade-in">
+      <h3>Projects</h3>
+      <div class="projects-grid">
+      </div>
+      </section>
+
+        <article  class="project-card">
+  <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981a?auto=format&fit=crop&w=800&q=80" alt="Laptop coding">
+  <h4>Project One</h4>
+  <p>Short description</p>
+</article><section id="about" class="about container fade-in">
+  <h3>About</h3>
+  <p>I am a BCA (Hons) AI & Data Science student passionate about coding and web development. This portfolio project is part of my Lab Assignment, showcasing my skills in HTML, CSS, Flexbox, Grid, responsive design, animations, and clean UI layout.</p>
+</section>
+
+<article class="project-card">
+  <img src="https://images.unsplash.com/photo-1517430816045-df4b7de01d7f?auto=format&fit=crop&w=800&q=80" alt="Project 2">
+  <h4>Project Two</h4>
+  <p>Short description</p>
+</article>
+
+<article class="project-card">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Project 3">
+  <h4>Project Three</h4>
+  <p>Short description</p>
+</article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container fade-in">
+      <h3>Contact</h3>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Demo: message not sent.');">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Payal — All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+  // Set current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const menuToggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+
+  menuToggle.addEventListener('click', () => {
+    nav.classList.toggle('nav-open');
+  });
+</script>
+    
+</body>
+</html>
